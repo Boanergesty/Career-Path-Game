@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boanergesty's Career Board</title>
+<linkrel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Passion+One:wght@400;700&family=Press+Start+2P&family=VT323&display=swap">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <div class="bar">
+        <div class="brand">Boanergesty's Career Board</div>
+        <button id="back" hidden>Kembali ke beranda</button>
+    </div>
+
+    <main id="home">
+        <section class="hero">
+            <div>
+                <h1>Lempar dadunya, <span>Kenalan sama aku.</span></h1>
+                <p>Haloo! Aku Boanergesty, panggil aku Boa. Aku mahasiswa Universitas Gunadarma jurusan Sistem Informasi. Permainan ini adalah portofolioku! Tiap petak menyimpan satu cerita : proyek, skill, atau langkah karierku. Yuk mainkan!!
+                </p>
+                <button class="primary" id="play">Let's go play!</button>
+            </div>
+            <div class="stage">
+                <div class="big" id="preview"></div>
+                <em id="moto"></em>
+                <strong>Pilih karaktermu</strong>
+                <div class="picker" id="picker"></div>
+                <div class="heads" id="heads"></div>
+            </div>
+        </section>
+        <ol class="rules">
+            <li><h3>Lempar dadu</h3><p>Angka 1 sampai 6 menentukan berapa langkah ciboo berjalan.</p></li>
+            <li><h3>Baca petaknya</h3><p>Detail dan link muncul di panel samping papan.</p></li>
+            <li><h3>Jelajahi bebas</h3><p>Tidak ada garis finish. Terus berkeliling, atau klik petak mana saja.</p></li>
+        </ol>
+    </main>
+
+    <main id="game" class="game" hidden>
+        <div class="board" id="board">
+            <div class="center">
+                <h2>Career Journey</h2>
+                <div class="die" role="img" aria-label="Dadu"></div>
+                <div class="status" id="status" aria-live="polite">Giliranmu!</div>
+                <button class ="primary" id="roll">Lempar dadu</button>
+            </div>
+            <div id="token"></div>
+        </div>
+        <aside class="panel" id="panel">
+            <header id="ph"><small id="pk"></small><h2 id="pt"></h2></header>
+            <div class="body" id="pb"></div>
+            <div class="progress"><p class="note" id="count"></p><div><i id="fill"></i></div></div>
+        </aside>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+body{margin:0}[hidden]{display:none!important}img{max-width:100%}
+
+:root{
+    --teal:#86DBDE; --pink:#DF6390; --rose:#E4BCC4; --gelap:#492716;
+    --bg:#FBF1F3; --paper:#FFFAFB; --ink:#492716;
+    --f-judul:'Press Start 2P', monospace; 
+    --f-isi:'Jersey 25', system-ui, sans-serif;
+    --f-brand:'Passion One', Impact, sans-serif;
+    --f-pixel:'VT323', monospace;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-isi);
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+    padding-block:20px 40px}
+
+h1,h2,h3{font-family:var(--f-brand);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto}
+button,.btn{font:600 1rem var(--f-brand);cursor:pointer;border-radius:999px;border:2px solid var(--gelap);
+    padding:10px 22px;background:var(--paper);color:var(--gelap);text-decoration:none;display:inline-block}
+.btn.primary,button.primary{background:var(--pink);color:var(--ink)
+box-shadow:0 4px 0 var(--gelap)}
+button.primary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--gelp)}
+button:disabled{opacity:.55;cursor:default}
+button:fokus-visible,a:focus-visible{outline:3px solid var(--gelap);outline-offset:3px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.brand{font:700 1.15rem vr(--f-brand);color:var(--gelap)}
+
+.hero{display:gird;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:440px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);color:var(--gelap)}
+.hero h1 span{color:var(--pink)}
+.hero p {max-width:52ch;margin:18px 0 26px;font-size:1.1rem}
+.stage{background:var(--rose);border:3px solid var(--gelap);border-radius:24px;padding:24px;
+    box-shadow:10px 10px 0 var(--teal);display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+.stage .big{width:170px;height:210px}
+.picker{diplay:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.picker button{padding:4px;width:64px;height:72px;border-radius:16px}
+.picker button[aria-pressed=true]{background:var(--pink);box-shadow: 0 0 0 3px var(--pink)}
+.picker svg{width:100%;height:100%}
+.rules li{counter-increment:s;background}
