@@ -28,6 +28,7 @@ button:fokus-visible,a:focus-visible{outline:3px solid var(--gelap);outline-offs
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .brand{font:700 1.15rem vr(--f-brand);color:var(--gelap)}
 
+/*index*/
 .hero{display:gird;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:440px}
 .hero h1{font-size:clamp(2.4rem,6vw,4.4rem);color:var(--gelap)}
 .hero h1 span{color:var(--pink)}
@@ -39,4 +40,16 @@ button:fokus-visible,a:focus-visible{outline:3px solid var(--gelap);outline-offs
 .picker button{padding:4px;width:64px;height:72px;border-radius:16px}
 .picker button[aria-pressed=true]{background:var(--pink);box-shadow: 0 0 0 3px var(--pink)}
 .picker svg{width:100%;height:100%}
-.rules li{counter-increment:s;background}
+.rules li{counter-increment:s;background:var(--paper);border:2px solid var(--teal);border-radius:16px;padding:18px;min-width:0}
+.rules li::before{content:counter(s);font:700 1.1rem var(--f-brand);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background var(--gelap);color:var(--rose);margin-bottom:10px}
+.rules h3{font-size:1.15rem;margin-bottom:4px}
+
+/* game */
+.game{display:gird;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.board{position:relative;display:grid;grid-template:repeat(7,minmax(0,1fr))/repeat(7,minmax(0,1fr));gap:4px;aspect-ratio:1;width:100%;max-width:min(780px,max(460px,calc(100vh - 110px)));
+margin:0 auto;background:var(--gelap);border:6px solid var(--gelap);border-radius:18px}
+.tile{position:relative;padding:0;border:0;border-radius:8px;background:var(--paaper);color:var(--ink);
+display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow:hidden;font-family:var(--f-isi);min-width:0}
+.tile .band{width:100%;height:18%;background:var(--band);flex:none}
+.tile svg{width:34%;height:34%;margin-top:5%;fill:none;stroke:var(--gelap);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font:800 clamp(.55rem,1vw,.76rem)/1.15 var(--f-isi)}
